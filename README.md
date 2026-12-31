@@ -1,16 +1,20 @@
-### Hi there 👋
+<a href="https://github.com/Wirtinius/reliable-delivery">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wirtinius/Wirtinius/main/header-dark.svg">
+    <img alt="A short coding story: a test fails because the code trusts the status 200. One line changes, and all 29 tests pass." src="https://raw.githubusercontent.com/Wirtinius/Wirtinius/main/header-light.svg" width="600">
+  </picture>
+</a>
 
-<!--
-**Wirtinius/Wirtinius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+Hi, I'm Alen, a backend engineer from Kazakhstan. I like finding out why something is slow or broken, and making it work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I head the technical department at Digital Bridge, still write code, and do a master's in Computer Science in China. Mostly Python, Django, FastAPI and PostgreSQL.
+
+**Open projects**
+
+- [reliable-delivery](https://github.com/Wirtinius/reliable-delivery): the story above, in full. It delivers records to a partner that sometimes says 200 when it means no
+- [frametime-triage](https://github.com/Wirtinius/frametime-triage): an AI agent that finds which change made a game build slower
+- [ten-rewards](https://github.com/Wirtinius/ten-rewards): a game on real bike trips in Jersey City and Hoboken. [Play it](https://bikes.alenserikbayev.com)
+
+More about me: [alenserikbayev.com](https://alenserikbayev.com)
