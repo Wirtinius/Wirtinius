@@ -8,6 +8,7 @@ from pathlib import Path
 
 W, CW, FS, LH, X0 = 600, 9.6, 16, 27, 24
 T = 17.0  # seconds in one round
+GAP = 16  # empty space under the window, so that the text does not stick to it
 FONT = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 THEMES = {
     "dark": dict(bg="#0d1117", bar="#161b22", line="#30363d", text="#e6edf3", kw="#ff7b72", fn="#d2a8ff",
@@ -116,7 +117,7 @@ def draw(c):
              + f".all{{animation:round {T}s linear infinite}}.cur{{animation:blink 1.1s step-end infinite}}}}")
     title = "A short coding story: a test fails because the code trusts the status 200. One line changes, and all 29 tests pass."
     dots = "".join(f'<circle cx="{24 + 18 * i}" cy="18" r="5.5" fill="{col}"/>' for i, col in enumerate(("#ff5f57", "#febc2e", "#28c840")))
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{title}">'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H + GAP}" width="{W}" height="{H + GAP}" role="img" aria-label="{title}">'
             f'<title>{title}</title><style>{style}</style>'
             f'<clipPath id="w"><rect width="{W}" height="{H}" rx="10"/></clipPath><g clip-path="url(#w)">'
             f'<rect width="{W}" height="{H}" fill="{c["bg"]}"/><g class="all">{"".join(body)}</g>'

@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-<br><br>
+<br>
 
 Hi, I'm Alen, a backend engineer from Kazakhstan. I like finding out why something is slow or broken, and making it work.
 
