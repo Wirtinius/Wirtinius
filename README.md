@@ -13,6 +13,7 @@ I head the technical department at Digital Bridge, still write code, and do a ma
 
 **Open projects**
 
+- [paper-broker](https://github.com/Wirtinius/paper-broker): a broker with play money, built from three services. Break one in the middle of a purchase, and the money is still taken only once
 - [reliable-delivery](https://github.com/Wirtinius/reliable-delivery): the story above, in full. It delivers records to a partner that sometimes says 200 when it means no
 - [frametime-triage](https://github.com/Wirtinius/frametime-triage): an AI agent that finds which change made a game build slower
 - [ten-rewards](https://github.com/Wirtinius/ten-rewards): a game on real bike trips in Jersey City and Hoboken. [Play it](https://bikes.alenserikbayev.com)
