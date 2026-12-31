@@ -9,7 +9,7 @@
 
 Hi, I'm Alen, a backend engineer from Kazakhstan. I like finding out why something is slow or broken, and making it work.
 
-I head the technical department at Digital Bridge, still write code, and do a master's in Computer Science in China. Mostly Python, Django, FastAPI and PostgreSQL.
+I head the technical department at Digital Bridge, still write code, and do a master's in Computer Science at Beijing Institute of Technology. Mostly Python, Django, FastAPI and PostgreSQL.
 
 **Open projects**
 
